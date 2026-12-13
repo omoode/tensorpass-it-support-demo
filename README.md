@@ -10,5 +10,5 @@ A lightweight, zero-backend IT Helpdesk demo built with [`@tensorpass/aiconnect-
 
 ## How to test it
 1. Install the **AI Wallet** extension for [Chrome/Edge/Brave](https://chromewebstore.google.com/detail/ai-wallet/gkmgamdkmlidbjfmheeghkcjdofdafge) or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/ai-wallet/) and connect an AI account.
-2. Open the live GitHub Pages demo link (or open `index.html` locally).
+2. Open the live GitHub Pages demo link (https://omoode.github.io/tensorpass-it-support-demo/).
 3. Click **Connect** inside the chat widget and select one of the sample IT support prompts.
